@@ -1,6 +1,6 @@
 # ClaudeFlow
 
-**Global voice dictation for macOS in the style of Wispr Flow, using the voice dictation built into your local Claude Desktop app.**
+**System-wide voice dictation for macOS that reuses the dictation built into your local Claude Desktop app. Unofficial; not affiliated with Anthropic.**
 
 ![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
 ![Platform: macOS 14+](https://img.shields.io/badge/platform-macOS%2014%2B-lightgrey.svg)
